@@ -17,7 +17,7 @@
     "@types/next": "^9.0.0",
     "@vercel/analytics": "^1.6.1",
     "classnames": "^2.5.1",
-    "dompurify": "^3.3.1",
+    "dompurify": "^3.4.0",
     "framer-motion": "^12.23.26",
     "nanoid": "^5.1.6",
     "next": "~15.4.10",
